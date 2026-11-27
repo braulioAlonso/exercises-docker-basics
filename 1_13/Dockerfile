@@ -4,13 +4,7 @@ WORKDIR /usr/src/app
 
 COPY . .
 
-RUN git config --global http.sslVerify false
-
-ENV GOPROXY=direct
-
-ENV GOSUMDB=off
-
-RUN go build
+RUN go build -o server .
 
 ENV PORT=8080
 
