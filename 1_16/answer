@@ -1,0 +1,8 @@
+URL del aplicativo
+https://estudiantes-weld.vercel.app/students/1
+
+Descripción
+Se uso vercel para el despliegue del servicio web, fue el proveedor mas fácil de usar. Unicamente accediendo a su pagina web y dandole acceso directo al proyecto cargado en github se realizó el despliegue sin novedades 
+
+URL github
+https://github.com/braulioAlonso/estudiantes_api.git
